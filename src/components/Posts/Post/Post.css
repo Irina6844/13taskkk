@@ -1,0 +1,33 @@
+.post {
+  padding: 20px;
+  max-width: 450px;
+  width: 100%;
+  background-color: #f8f9fa;
+  border-left: 4px solid #007bff;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  transition: all 0.5s;
+}
+
+.post:hover {
+transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  background-color: #f1f3f5; 
+}
+
+
+.postId{
+font-size: 20px;
+text-align: center;
+}
+
+.postTitle{
+ color: #007bff;
+ font-size: 28px;
+}
+
+.postBody{
+color: #6c757d;
+font-size: 18px;
+}
