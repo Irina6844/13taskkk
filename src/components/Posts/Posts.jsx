@@ -1,8 +1,8 @@
-import React, { useState } from "react";
-import { useEffect } from "react";
+import React, { useState, useEffect } from "react";
 import Post from "./Post/Post";
-import "./Posts.css";
 import { NavLink } from "react-router-dom";
+
+import "./Posts.css";
 
 const Posts = () => {
   const [posts, setPosts] = useState([]);
@@ -17,13 +17,11 @@ const Posts = () => {
     <section>
       <div className="container">
         <div className="posts">
-          {posts.map((postItem) => {
-            return (
-              <NavLink key={postItem.id} to={`/posts/${postItem.id}`}>
-                <Post post={postItem} />
-              </NavLink>
-            );
-          })}
+          {posts.map((postItem) => (
+            <NavLink key={postItem.id} to={`/posts/${postItem.id}`}>
+              <Post post={postItem} />
+            </NavLink>
+          ))}
         </div>
       </div>
     </section>
@@ -31,3 +29,4 @@ const Posts = () => {
 };
 
 export default Posts;
+

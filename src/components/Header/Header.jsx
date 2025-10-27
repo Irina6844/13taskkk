@@ -7,7 +7,6 @@ const Header = () => {
     <div>
       <header>
         <div className="container">
-        
           <Nav />
         </div>
       </header>
