@@ -10,14 +10,15 @@ const Posts = () => {
   useEffect(() => {
     fetch("https://jsonplaceholder.typicode.com/posts")
       .then((response) => response.json())
-      .then((json) => setPosts(json));
+      .then((res) => setPosts(res));
   }, []);
 
   return (
     <section>
       <div className="container">
         <div className="posts">
-          {posts.map((postItem) => (
+          {
+          posts.map((postItem) => (
             <NavLink key={postItem.id} to={`/posts/${postItem.id}`}>
               <Post post={postItem} />
             </NavLink>

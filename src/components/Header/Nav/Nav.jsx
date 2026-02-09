@@ -8,16 +8,11 @@ const Nav = () => {
       <nav>
         <div className="container">
           <div className="navLinks">
-        <NavLink to='/'> Home</NavLink>
-        <NavLink to='/todos'> Todos</NavLink>
-        <NavLink to='/posts'> Posts</NavLink>
-     
-
+            <NavLink to='/'> Home</NavLink>
+            <NavLink to='/todos'> Todos</NavLink>
+            <NavLink to='/posts'> Posts</NavLink>
           </div>
-
         </div>
-
-
       </nav>
     </div>
   )
